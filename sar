@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="refresh" content="0;url=https://sarfotografias.portfoliobox.net/" />
+  <title>Redirigiendo…</title>
+  <meta name="robots" content="noindex">
+  <script>
+    window.location.replace("https://sarfotografias.portfoliobox.net/");
+  </script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fafafa;
+      color: #333;
+      text-align: center;
+      padding-top: 20%;
+    }
+    a {
+      color: #0073e6;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h2>Redirigiendo a Sar Fotografías...</h2>
+  <p>Si no se abre automáticamente, <a href="https://sarfotografias.portfoliobox.net/">hacé clic aquí</a>.</p>
+</body>
+</html>
